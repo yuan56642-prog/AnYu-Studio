@@ -2,6 +2,14 @@
 
 Obsidian 的中文手账、生活胶片、阅读、白板、月历与回顾工具。提供独立空白模板库，适配 Windows、iPhone 和 iPad。
 
+## 视频说明书
+
+**[下载或打开操作演示视频（MP4）](https://github.com/yuan56642-prog/AnYu-Studio/releases/download/v1.3.12/AnYu-2x.mp4)** · 约 8 分 40 秒，1080P，中文旁白、字幕与背景音乐。
+
+从新建手账开始，依次演示生活胶片、月历、年度回顾、阅读影视、白板、回收站和多端同步。视频采用真实界面截图与模拟操作，部分功能为演示示意。
+
+[查看版本发布页及附件](https://github.com/yuan56642-prog/AnYu-Studio/releases/tag/v1.3.12)
+
 ## 下载 1.3.12 移动适配测试版
 
 [下载完整空白模板包（ZIP）](https://github.com/yuan56642-prog/AnYu-Studio/raw/main/AnYu-Mobile-Vault-1.3.12.zip)
@@ -21,4 +29,4 @@ Obsidian 的中文手账、生活胶片、阅读、白板、月历与回顾工�
 
 ## 当前测试状态
 
-模拟双设备同步、配置冲突保护、原有笔记读写及主要模块回归已通过；真实 iPhone/iPad 的 iCloud 往返同步及视觉、触控验收仍待实机确认。
+模拟双设备同步、配置冲突保护、原有笔记读写及主要模块回归已通过；作者已确认 iPhone 与 iPad 的实际 iCloud 同步正常；其余视觉、触控细节及并发离线编辑尚未全面实机验证。
